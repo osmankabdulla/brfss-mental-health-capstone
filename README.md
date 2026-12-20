@@ -2,6 +2,14 @@
 
 Graduate capstone on BRFSS 2024; tuned random forest recorded 0.840 test ROC-AUC and 0.514 PR-AUC in its weekly experiment.
 
+## Integrated graduate research paper
+
+[Read the full integrated capstone report (technical and non-technical sections)](integrated_capstone_report.pdf).
+
+> **Academic and research-use notice:** This is a graduate-level, multi-semester academic research paper prepared for a degree program, not presented as formally certified, peer-reviewed, institutionally endorsed, or independently validated research. It is shared solely for educational and professional portfolio purposes. Do not use it as a basis for funded research, real-world experiments, clinical decisions, or other consequential applications. Independent expert review and validation are required before any research or practical use.
+
+The PDF retains the submitted report's original findings, references, limitations, and AI-use disclosures. The original report references earlier notebook repository names; the current portfolio notebooks are linked below.
+
 ## Approach
 - Prepared CDC BRFSS fixed-width data; frequent mental distress defined as ≥14 mentally unhealthy days in the prior 30 days.
 - Explored regularization, feature selection, PCR/PLSR, logistic regression, SVM, random forest, KNN, gradient boosting and K-means.
